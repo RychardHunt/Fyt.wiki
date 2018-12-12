@@ -2,3 +2,4 @@
 * Height
 * Weight
 * Excercises that user cannot do
+* Schedule
