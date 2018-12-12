@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/RychardHunt/Fyt/wiki/User-Profile)
