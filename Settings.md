@@ -8,7 +8,6 @@
   * Lose Fat
   * Gain Muscle
   * Lose Fat & Gain Muscle
-* Exercises that user cannot do
 * Schedule
   * Choose: How do you want to manage your schedule? (What days)
      * Plan it for me!
@@ -18,3 +17,11 @@
      * I'll allocate my time
   * What days are you free
   * How much time do you have every day?
+* Exercises Preferences
+  * Skip these exercises
+  * Intensity
+  * How much have you trained in the past?
+  * How much variety?
+  * Include warmup & cooldown?
+* Equipment Available
+
