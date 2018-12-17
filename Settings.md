@@ -24,4 +24,5 @@
   * How much variety?
   * Include warmup & cooldown?
 * Equipment Available
+* Rate Fyt
 
