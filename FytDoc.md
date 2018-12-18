@@ -23,7 +23,7 @@
 * `exercise` - Defines which excercise this workout panel is for
 
 #### State
-* 'modalVisible' -Determines whether the modal to edit workouts is visible
+* `modalVisible` -Determines whether the modal to edit workouts is visible
 
 #### Methods
-* 'displayModal' - Code that toggles the modal view on and off
+* `displayModal` - Code that toggles the modal view on and off
