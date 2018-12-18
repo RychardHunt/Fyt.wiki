@@ -4,9 +4,15 @@
 
 ### Set Component
 
- * `name`    The {String} name of the package to disable.
- * `options` (optional) The {Object} with disable options (default: {}):
- * `trackTime`     A {Boolean}, `true` to track the amount of time taken.
- * `ignoreErrors`  A {Boolean}, `true` to catch and ignore errors thrown.
- * `callback` The {Function} to call after the package has been disabled.
 
+
+
+### WorkoutPanel
+####Props
+* `exercise` - Defines which excercise this workout panel is for
+
+####State
+* 'modalVisible' -Determines whether the modal to edit workouts is visible
+
+#### Methods
+* 'displayModal' - Code that toggles the modal view on and off
