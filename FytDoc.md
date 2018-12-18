@@ -8,10 +8,10 @@
 
 
 ### WorkoutPanel
-####Props
+#### Props
 * `exercise` - Defines which excercise this workout panel is for
 
-####State
+#### State
 * 'modalVisible' -Determines whether the modal to edit workouts is visible
 
 #### Methods
