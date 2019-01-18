@@ -43,36 +43,44 @@
 
 
 #### Methods
-/**
-*@param
-*@return
-*/
 
+```javascript
 /**
 * getScheduleObjects: (words in 'word' represent state) Adds objects to the 'users' array that represent periods of time from the local calendar.
 *@param calendarday Object: Accept an array of calendar events from the local calendar
 */
+```
 
+```javascript
 /**
 * async addEvent: (words in 'word' represent state) Asks the user permission to access the local Calendar. Upon receiving an allow, inserts a calendar event on 'date' with the title of 'text' beginning at 'hour' hours and 'minute' minutes. The event lasts for 'durationhour' hours and 'durationminute' minutes.
 */
+```
 
+```javascript
 /**
 * async getEvent: (words in 'word' represent state) Asks the user permission to access the local Calendar. Upon receiving an allow, grants an array of calendar events from the local calendar and uses getScheduleObjects(Object[]) to receive array and insert new events into the 'users' array.
 */
+```
 
+```javascript
 /**
 *insertCalendarEvent(): return whether or not an event can be added based on if event occupies the time slot of another.
-*@return pass: returns boolean
+*@return pass Boolean: returns boolean
 */
+```
 
+```javascript
 /**
 * async changeCalendarState: Switches the showSchedule state from true to false and vice versa
 */
+```
 
+```javascript
 /**
 * secondstoheight: returns portion of seconds from total seconds of day and multiplied by the height of the view
 *@param height Number: Height of the total view
 *@param seconds Number: Number of seconds that the event lasts
-*@return pass: returns Number
+*@return pass Number: returns Number
 */
+```
