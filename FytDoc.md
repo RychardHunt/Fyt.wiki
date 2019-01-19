@@ -148,3 +148,22 @@
 *@param password String: Password of user
 */
 ```
+
+### Register
+#### Props
+* `startOnboardingFunction()` A function that will begin the On-boarding sequence
+* `showLogin()` A function that will show login
+#### State
+* `email` Determines the user's email
+* `password` Determines the password for the account
+* `passwordtwo` Determines the password to compare and match
+#### Methods
+
+```javascript
+/**
+* signupUser : Creates new user depending on parameters
+*@param email String: The email of the new user
+*@param password String: The password of the new user
+*@param passwordtwo String: The confirmation password of new user
+*/
+```
