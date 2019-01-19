@@ -98,6 +98,7 @@
 * `offsetX` Determines the starting coordinate of the animated content
 * `step` Determines which page is to be used
 
+#### Methods
 ```javascript
 /**
 * finishOnboarding : Inserts an user object created by the namearray, typearray, and inputarray into a database
@@ -122,5 +123,28 @@
 ```javascript
 /**
 * handleSkipClick (event) : Skips the input sequence.
+*/
+```
+
+### FormTrain
+#### Props
+* `showRegistration()` A function that will navigate to registration
+#### State
+* `email` Determines the user's email
+* `password` Determines the password for the account
+
+#### Methods
+```javascript
+/**
+* firebase.auth().onAuthStateChanged : If a user is received, sign the user in. Else, sign out.
+*@param user Object: Accepts a user object.
+*/
+```
+
+```javascript
+/**
+* loginUser : Login function for a user's email and password
+*@param email String: Email of user
+*@param password String: Password of user
 */
 ```
