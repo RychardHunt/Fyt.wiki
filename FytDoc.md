@@ -84,3 +84,43 @@
 *@return pass Number: returns Number
 */
 ```
+
+### FormTrain
+#### Props
+* `type` Determines the array of types that the inputs will be
+* `name` Determine the array of names that the inputs will be
+#### State
+* `statistic` Determines the value that will be pushed into the input array
+* `counter` Determines which input will be in view
+* `typeholder` Contains an array of the types of inputs
+* `nameholder` Contains an array of the names of inputs
+* `inputholder` Contains an array of the of inputs
+* `offsetX` Determines the starting coordinate of the animated content
+* `step` Determines which page is to be used
+
+```javascript
+/**
+* finishOnboarding : Inserts an user object created by the namearray, typearray, and inputarray into a database
+*@param namearray String[]: Accept an array of strings representing the name of inputs
+*@param typearray String[]: Accept an array of strings representing the type of inputs
+*@param inputarray String[]: Accept an array of strings representing the inputs
+*/
+```
+
+```javascript
+/**
+* handleClick (event) : Changes the input screen to go to the next input. Upon finishing the final step, finishOnboarding accepts inputs and is triggered.
+*/
+```
+
+```javascript
+/**
+* handleBackClick (event) : Changes the input screen to go to the input before.
+*/
+```
+
+```javascript
+/**
+* handleSkipClick (event) : Skips the input sequence.
+*/
+```
