@@ -169,8 +169,16 @@
 ```
 
 ### DrawerNav
+The main hub component of the application. Dispalys to TabNav.js (default) and Settings.js
+No paramaters or methods.
+
+### SideBar
+The presentational component of DrawerNav. A side bar that defines and displays a list of components accessible by the drawerNav. 
+#### Props
 ```javascript
-/** 
-*
-*
-*
+/**
+* @param navigation DrawerNavigator: The react-navigation component.
+*/
+```
+
+### TabNav
