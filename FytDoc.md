@@ -177,17 +177,19 @@ The presentational component of DrawerNav. A side bar that defines and displays 
 #### Props
 ```javascript
 /**
-* @param navigation DrawerNavigator: The react-navigation component.
+* @param navigation DrawerNavigator: The react-navigation component. Passed in from the parent component DrawerNav.
 */
 ```
 
 ### TabNav
 The navigational component that displays the main screens for the application. Includes a footer with buttons linking to each screen.
 #### Props
-The navigation prop used in TabNav is defined within the the component, overriding the navigation prop of the parent DrawerNav navigator.
+The navigationState prop used in TabNav is passed in automatically from react-navigation TabNavigator.
 ```javascript
 /**
-* @param navigation TabNavigator: The react-navigation component.
+* @param navigationState NavigationState: The react-navigation navigator's NavigationState prop. Includes .index sub-param
+*    which is an integer indicating which of the TabNavigator's tabs is the active one.
+* @param navigation TabNavigator: The navigation component.
 */
 ```
 
@@ -197,6 +199,7 @@ The header component which is displayed on most screens in the application. Disp
 ```javascript
 /**
 * @param title String: The title of the screen, displayed in the header
+* @param navigation TabNavigator: The navigation component.
 */
 ```
 
@@ -205,6 +208,6 @@ Displays a list of text and icons in a ?x2 scrolling list of squares. Each each 
 #### Props
 ```javascript
 /**
-* @param navigate DrawerNavigator: The navigation component.
+* @param navigate TabNavigator: The navigation component. From the parent component TabNav (which has access to DrawerNav).
 */
 ```
