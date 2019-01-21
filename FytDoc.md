@@ -126,7 +126,7 @@
 */
 ```
 
-### FormTrain
+### Login
 #### Props
 * `showRegistration()` A function that will navigate to registration
 #### State
