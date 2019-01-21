@@ -182,3 +182,27 @@ The presentational component of DrawerNav. A side bar that defines and displays 
 ```
 
 ### TabNav
+The navigational component that displays the main screens for the application. Includes a footer with buttons linking to each screen.
+#### Props
+The navigation prop used in TabNav is defined within the the component, overriding the navigation prop of the parent DrawerNav navigator.
+```javascript
+/**
+* @param navigation TabNavigator: The react-navigation component.
+*/
+```
+
+### Head
+The header component which is displayed on most screens in the application. Displays the title of the screen and a menu button which opens the DrawerNavigator.
+#### Props
+```javascript
+/**
+* @param title String: The title of the screen, displayed in the header
+*/
+
+### Profile 
+Displays a list of text and icons in a ?x2 scrolling list of squares. Each each text/icon pair has one square.
+#### Props
+```javascript
+/**
+* @param navigate DrawerNavigator: The navigation component.
+*/
