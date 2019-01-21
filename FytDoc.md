@@ -198,6 +198,7 @@ The header component which is displayed on most screens in the application. Disp
 /**
 * @param title String: The title of the screen, displayed in the header
 */
+```
 
 ### Profile 
 Displays a list of text and icons in a ?x2 scrolling list of squares. Each each text/icon pair has one square.
@@ -206,3 +207,4 @@ Displays a list of text and icons in a ?x2 scrolling list of squares. Each each 
 /**
 * @param navigate DrawerNavigator: The navigation component.
 */
+```
