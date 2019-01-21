@@ -208,6 +208,6 @@ Displays a list of text and icons in a ?x2 scrolling list of squares. Each each 
 #### Props
 ```javascript
 /**
-* @param navigate TabNavigator: The navigation component. From the parent component TabNav (which has access to DrawerNav).
+* @param navigation TabNavigator: The navigation component. From the parent component TabNav (which has access to DrawerNav).
 */
 ```
