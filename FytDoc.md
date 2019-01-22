@@ -10,6 +10,22 @@
 #### Methods
 * `handleFormSubmit` Processes the data from the modal form once it has been submitted
 
+### SetContainer
+#### Props
+
+#### Methods
+```javascript
+/** constructor:
+* @param props: The props to be initialized
+*/
+```
+```javascript
+/** changeSetCompletionStatus:
+* @param exercise 
+*
+*/
+```
+
 ### Set 
 #### Props
 * `setNumber` The set number of this set (1-n)
@@ -197,3 +213,4 @@ The header component which is displayed on most screens in the application. Disp
 Displays a list of text and icons in a ?x2 scrolling list of squares. Each each text/icon pair has one square.
 #### Props
 * `navigation` The navigation component. From the parent component TabNav (which has access to DrawerNav).
+
