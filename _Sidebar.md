@@ -1,8 +1,20 @@
+# Fyt
+
+***
+
 ## Onboarding
+
+***
+
 
 
 ## Commonly Needed
-Style guide
+
+***
+
+### Style guide
 
 
 ## Tech Stack Docs
+
+***
