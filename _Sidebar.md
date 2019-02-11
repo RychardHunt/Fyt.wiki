@@ -6,3 +6,4 @@
 [React Native](https://facebook.github.io/react-native/docs/getting-started.html)
 
 [Native Base](http://docs.nativebase.io/)
+## Other Resources
